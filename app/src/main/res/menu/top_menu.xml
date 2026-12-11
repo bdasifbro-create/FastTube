@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_join_telegram"
+        android:title="Join Telegram" />
+    <item
+        android:id="@+id/action_remove_ads_24h"
+        android:title="Remove ads 24h" />
+    <item
+        android:id="@+id/action_app_settings"
+        android:title="App settings" />
+    <item
+        android:id="@+id/action_reload"
+        android:title="Reload" />
+    <item
+        android:id="@+id/action_share_app"
+        android:title="Share app" />
+    <item
+        android:id="@+id/action_exit"
+        android:title="Exit" />
+</menu>
